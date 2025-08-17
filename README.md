@@ -1,3 +1,25 @@
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/star-wars-angular.git
+   cd star-wars-angular
+
+2. Install dependencies:
+
+npm install
+
+3. Run the app:
+
+ng serve
+
+4. Open in browser:
+
+http://localhost:4200/
+
 # SwapiCharacters
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.15.

@@ -1,0 +1,63 @@
+<nav class="navbar">
+  <div class="navbar-left">STAR WARS</div>
+  <div class="navbar-right">THE SWAPI PROJECT</div>
+</nav>
+
+<!-- Frame below navbar -->
+<div class="frame">
+  <div class="left-section">
+    <!-- Filters go here -->
+    <div class="detail-container">
+      <div>
+        <img src="/src/assets/images/globe.png" alt="Image" />
+
+      </div>
+      <div *ngIf="character">
+        <h5>Name: {{ character.name }}</h5>
+        <p>
+          Born: {{character.birth_year}}
+        </p>
+        <p>
+          Gender: {{character.gender}}
+        </p>
+        <p>
+          Height: {{character.height}}
+        </p>
+        <p>
+          Weight: {{character.weight}}
+        </p>
+        <p>Created At: {{character.created}}</p>
+        <p>Edited At: {{character.edited}}</p>
+        <p>Hair Color: {{character.hair_color}}</p>
+        <p>Eye Color: {{character.eye_color}}</p>
+        <p>Skin Color: {{character.skin_color}}</p>
+        <p>Planet Name: {{ character.homeworld }}</p>
+        <p>Species: {{ character.species }}</p>
+
+      </div>
+    </div>
+    
+  </div>
+
+  <div class="right-section">
+      <div class="character-container">
+      <div class="character-heading">
+        <h6>FILMS</h6>
+        <p *ngFor="let film of character?.films" class="film-item">
+          {{ film }}
+        </p>
+        
+        <h6>VECHILES</h6>
+        <p *ngFor="let vehicle of character?.vehicles" class="film-item">
+          {{ vehicle }}
+        </p>
+        <h6>STARSHIPS</h6>
+        <p *ngFor="let starship of character?.starships" class="film-item">
+          {{ starship }}
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  

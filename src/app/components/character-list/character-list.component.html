@@ -1,0 +1,58 @@
+<div class="character-container">
+    <div class="right-section">
+      <div class="character-heading">
+        <h2>SEARCH RESULTS</h2>
+      </div>
+  
+      <table class="table">
+        <thead>
+          <tr>
+            <th>SI No.</th>
+            <th>Character Name</th>
+            <th>Species</th>
+            <th>Birth Year</th>
+          </tr>
+        </thead>
+        <!-- <tbody>
+          <tr *ngFor="let character of paginatedData; let i = index">
+            <td>{{ (currentPage-1)*itemsPerPage + i + 1 }}</td>
+            <td>{{ character.name }}</td>
+            <td>{{ character.species }}</td>
+            <td>{{ character.birth_year }}</td>
+          </tr>
+        </tbody> -->
+        <tbody>
+            <tr *ngFor="let character of paginatedData; let i = index">
+              <td>{{ (currentPage-1)*itemsPerPage + i + 1 }}</td>
+              <td>
+                
+                <!-- <a href="/character/:id" class="character-link">
+                  {{ character.name }}
+                </a> -->
+                  <a [routerLink]="['/people', (currentPage-1)*itemsPerPage + i + 1 ]" class="character-link">
+                  {{ character.name }}
+                </a>
+                
+              </td>
+              <td>{{ character.species }}</td>
+              <td>{{ character.birth_year }}</td>
+            </tr>
+          </tbody>
+          
+      </table>
+  
+      <!-- Pagination container -->
+      <div class="pagination-container">
+        <div class="pagination">
+          <button 
+            *ngFor="let page of totalPagesArray" 
+            (click)="goToPage(page)" 
+            [class.active]="currentPage === page">
+            {{ page }}
+          </button>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+  

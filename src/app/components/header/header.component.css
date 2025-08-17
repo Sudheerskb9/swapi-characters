@@ -1,0 +1,56 @@
+.navbar {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 1.5rem;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+  }
+  
+  .navbar-left {
+    font-size: 2rem;
+  }
+  
+  .navbar-right {
+    position: absolute;
+    right: 1.5rem;
+    bottom: 5px;
+  }
+  
+  /* Filters frame below navbar */
+  .filters-frame {
+    background-color: #e0e0e0;
+    padding: 15px;
+    margin: 10px 0;     /* spacing above/below */
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Page frame */
+  .frame {
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: row;
+    height: calc(100vh - 70px - 80px); /* minus navbar + filters */
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .left-section {
+    flex: 0 0 20%;
+    background: #d6d6d6;
+    padding: 30px 10px 30px 50px; /* top, right, bottom, left */
+  }
+  
+  .right-section {
+    flex: 0 0 80%;
+    background: #d6d6d6;
+    padding: 30px 20px 30px 10px; /* top, right, bottom, left */
+  }
+  
+  

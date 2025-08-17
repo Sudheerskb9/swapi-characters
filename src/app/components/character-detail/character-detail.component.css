@@ -1,0 +1,102 @@
+.navbar {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 0 1.5rem;
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+  }
+  
+  .navbar-left {
+    font-size: 2rem;
+  }
+  
+  .navbar-right {
+    position: absolute;
+    right: 1.5rem;
+    bottom: 5px;
+  }
+  
+  /* Filters frame below navbar */
+  .filters-frame {
+    background-color: #e0e0e0;
+    padding: 15px;
+    margin: 10px 0;     /* spacing above/below */
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Page frame */
+  .frame {
+    background-color: #f0f0f0;
+    display: flex;
+    flex-direction: row;
+    height: calc(100vh - 70px - 80px); /* minus navbar + filters */
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .left-section {
+    flex: 0 0 20%;
+    background: #d6d6d6;
+    padding: 30px 10px 30px 50px; /* top, right, bottom, left */
+  }
+  
+  .right-section {
+    flex: 0 0 75%;
+    background: #d6d6d6;
+    padding: 30px 50px 30px 10px; /* top, right, bottom, left */
+  }
+  
+
+  .detail-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 15px 15px;    
+    background: #ffffff;
+    border-radius: 0;   /* no rounded corners */
+  }
+  
+  
+  .detail-heading {
+    color: green;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  
+  .detail-container p {
+    margin: 0;    /* removes default top/bottom spacing */
+    padding: 0;   /* optional, removes padding */
+  }
+
+  .character-container {
+    /* display: flex; */
+    flex-direction: column;
+    /* align-items: center;  */
+    padding: 15px 15px;    
+    background: #ffffff;
+    border-radius: 0;   /* no rounded corners */
+  }
+  .character-heading {
+    color: green;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+  }
+  
+  .film-item {
+    margin: 0.5rem 0;         
+    padding: 0.5rem;         
+    color: black;            
+    background-color: #ccc;  
+    border-radius: 4px;      
+    font-size: 14px;          /* minimum text size */
+  }
+  
